@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="../WebContent/assets/CSS/style.css">
+<link rel="stylesheet" href="../WebContent/assets/CSS/styleDados.css">
+<title>Conta</title>
+</head>
+<body>
+	<section class="container">
+		<section class="dadosPrincipais">
+			<div class="linha-1">
+				<p class="nomeTitular" id="nomeTitular"></p>
+				<p class="statusConta" id="statusConta">Status da conta: </p>
+			</div>
+			<div class="linha-2">
+				<p class="nomeEst" id="nomeEst"></p>
+				<p class="statusCartao" id="statusCartao">Status do cartão: </p>
+				<p class="validadeCartao" id="validadeCartao">Validade do cartão: </p>
+			</div>
+		</section>
+
+		<!-- 
+		<section class="dadosAtendimento">
+            <div class="protocolo">
+                <p class="nomeDado">Protocolo do atendimento: </p>
+                <p class="Dado" id="protocolo">U202511170947</p>
+            </div>
+            <div class="data">
+                <p class="nomeDado">Data do atendimento: </p>
+                <p class="Dado" id="dataAtend"> 17/11/2025 09:49:12</p>
+            </div>
+
+        </section>
+		 -->
+		<section class="dadosEndereco">
+			<div class="linha-1">
+				<p class="logradouro" id="logradouro">Logradouro: </p>
+				<p class="cep" id="cep">CEP: </p>
+			</div>
+			<div class="linha-2">
+				<p class="bairro" id="bairro">Bairro: </p>
+				<p class="municipio" id="municipio">Município: </p>
+				<p class="uf" id="uf"></p>
+			</div>
+		</section>
+
+		<section class="dadosCartao">
+			<div class="linha-1">
+
+				<p class="ConTotal" id="conTotal">Consumo Total: R$</p>
+				
+				<p class="limDisponivel" id="limDisponivel">Limite Disponível: R$</p>
+				
+				<div class="alteravel">
+				<p class="LimTotal" id="limTotal" onclick="abrirAltLimite()">Limite Total: R$</p>
+				</div>
+				
+				
+				
+
+			</div>
+
+			<div class="linha-2">
+
+				<p class="valorFtr" id="vlrFatura">Valor da fatura: R$</p>
+				<p id="vencFtr">Vencimento da fatura:</p>
+
+
+			</div>
+
+
+			<button class="btnProdutos" onclick="revelarProdutos()">Produtos</button>
+
+
+
+		</section>
+		
+		
+		<div class="overlay" id="overlay"></div>
+		
+		<div class="modal" id="divProdutos">
+            <div>
+                <h3>Produtos</h3>
+					<div id="produtos">
+					
+					</div>
+                
+                
+            </div>
+            <button onclick="fecharProdutos()">Sair</button>
+        </div>
+        
+        <div class="modal" id="cancelarProduto">
+        	<h4>Deseja cancelar o produto?</h4>
+        	<button onclick="cancelarProduto()">Cancelar Produto</button>
+        	<button onclick="fecharProduto()">Sair</button>
+        </div>
+		
+		<div class="modal" id="aderirProduto">
+        	<h4>Deseja aderir ao produto?</h4>
+        	<button onclick="aderirProduto()">Aderir Produto</button>
+        	<button onclick="fecharProduto()">Sair</button>
+        </div>
+        
+        <div class="modal" id="atualizarLimite">
+        	<h4>Deseja alterar seu Limite?</h4>
+        	<label for="novoLimite">Limite desejado: </label>
+        	<input type="number" id="novoLimite">
+        	<button onclick="atualizarLimite()">Alterar Limite</button>
+        	<button onclick="fecharAltLimite()">Sair</button>
+        </div>
+
+	</section>
+
+	<script src="../WebContent/assets/JS/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,313 @@
+/* ======= RESET E BASE ======= */
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+	font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+	background: rgb(50, 50, 126);
+	display: flex;
+	justify-content: center;
+	padding: 2rem;
+	color: #333;
+}
+
+/* ======= CONTAINER PRINCIPAL ======= */
+.container {
+	min-width: 1000px;
+	width: 100%;
+	max-width: 1300px;
+	background: #fff;
+	padding: 2rem;
+	border-radius: 16px;
+	box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* ======= CAIXAS PADRÃO ======= */
+.linha-1, .linha-2 {
+	padding: 0.75rem 1rem;
+	background: #ffffff;
+	border: 1px solid #d7d7d7;
+	border-radius: 12px;
+	display: flex;
+	justify-content: space-between;
+	margin-bottom: 1rem;
+	transition: .2s;
+}
+
+.linha-1:hover, .linha-2:hover {
+	border-color: #333;
+}
+
+/* ======= TEXTOS ======= */
+p {
+	font-size: 1.05rem;
+	display: flex;
+	align-items: center;
+}
+
+/* ======= DADOS PRINCIPAIS ======= */
+.linha-1 .nomeTitular {
+	width: 80%;
+	padding-right: 1rem;
+	border-right: 2px solid #e4e4e4;
+}
+
+.linha-1 .statusConta {
+	width: 20%;
+	text-align: right;
+}
+
+.linha-2 .nomeEst {
+	width: 50%;
+}
+
+.linha-2 .statusCartao {
+	width: 30%;
+	text-align: center;
+	border-left: 2px solid #e4e4e4;
+	border-right: 2px solid #e4e4e4;
+}
+
+.linha-2 .validadeCartao {
+	width: 20%;
+	text-align: right;
+}
+
+/* ======= BOX DE ATENDIMENTO ======= */
+.dadosAtendimento {
+	width: 100%;
+	max-width: 400px;
+	padding: 1rem;
+	margin: 1.5rem 0;
+	background: #fafafa;
+	border: 1px solid #d7d7d7;
+	border-radius: 12px;
+}
+
+.protocolo, .data {
+	display: flex;
+	margin-bottom: 0.5rem;
+}
+
+.nomeDado {
+	font-weight: bold;
+	width: 50%;
+}
+
+/* ======= ENDEREÇO ======= */
+.dadosEndereco {
+	margin-top: 1rem;
+}
+
+.dadosEndereco .linha-1, .dadosEndereco .linha-2 {
+	border-radius: 8px;
+}
+
+/* ======= CARTÃO ======= */
+.dadosCartao .linha-1, .dadosCartao .linha-2 {
+	border-radius: 8px;
+}
+
+.alteravel {
+	padding: 0.75rem 1rem;
+	background: #ffffff;
+	border: 1px solid #d7d7d7;
+	border-radius: 12px;
+	display: flex;
+	justify-content: space-between;
+	transition: .2s;
+}
+
+.alteravel:hover {
+	border-color: #333;
+	cursor: pointer;
+}
+
+.dadosCartao p {
+	font-size: 1.1rem;
+	font-weight: 500;
+}
+
+/* ======= BOTÃO ======= */
+.btnProdutos {
+	margin-top: 1rem;
+	width: 200px;
+	padding: 0.75rem;
+	background: #0A66C2;
+	color: #fff;
+	border: none;
+	border-radius: 10px;
+	cursor: pointer;
+	font-size: 1rem;
+	font-weight: bold;
+	transition: .2s;
+}
+
+.btnProdutos:hover {
+	background: #084a8c;
+	transform: translateY(-2px);
+}
+
+.overlay {
+	display: none;
+	position: fixed;
+	top: 0;
+	left: 0;
+	width: 100vw;
+	height: 100vh;
+	background: rgba(0, 0, 0, 0.5);
+	z-index: 10;
+}
+
+.modal {
+	display: none;
+	position: fixed;
+	top: 50%;
+	left: 50%;
+	transform: translate(-50%, -50%);
+	z-index: 11;
+	padding: 1rem;
+	border: 1px solid black;
+	border-radius: 12px;
+	width: 30vw;
+	height: 80vh;
+	background-color: white;
+}
+
+.modal div {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+}
+
+.modal div h3 {
+	margin-bottom: 6px;
+}
+
+/* ======= PRODUTOS ======= */
+
+/* Estilo base do cartão de produto */
+.produto {
+	min-width: 100%;
+	padding: 1rem;
+	border-radius: 12px;
+	border: 2px solid #e2e2e2;
+	box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+	transition: .25s ease;
+	cursor: pointer;
+	padding: 1rem;
+}
+
+.produto:last-child {
+	margin-bottom: 2rem;
+}
+
+/* Nome do produto */
+.produto h4 {
+	font-size: 1.2rem;
+	color: #222;
+	margin-bottom: 0.5rem;
+}
+
+/* Valor */
+.produto p {
+	font-size: 1rem;
+	font-weight: 600;
+	color: #333;
+}
+
+/* ======= PRODUTO ATIVO ======= */
+.produtoAtivo {
+	border-color: #0A66C2;
+	background: #e9f2ff;
+}
+
+.produtoAtivo:hover {
+	transform: translateY(-4px);
+	box-shadow: 0 5px 15px rgba(10, 102, 194, 0.3);
+}
+
+/* ======= PRODUTO INATIVO ======= */
+.produtoInativo {
+	border-color: #d3d3d3;
+	background: #f7f7f7;
+	opacity: 0.8;
+}
+
+.produtoInativo:hover {
+	opacity: 1;
+	transform: translateY(-4px);
+	box-shadow: 0 5px 15px rgba(80, 80, 80, 0.2);
+}
+
+/* Badge (opcional para destacar o status) */
+.produtoAtivo::before, .produtoInativo::before {
+	content: attr(data-status);
+	font-size: 0.75rem;
+	font-weight: bold;
+	padding: 4px 8px;
+	border-radius: 8px;
+	margin-bottom: 6px;
+	display: inline-block;
+}
+
+.produtoAtivo::before {
+	background: #0A66C2;
+	color: #fff;
+}
+
+.produtoInativo::before {
+	background: #bdbdbd;
+	color: #fff;
+}
+
+#cancelarProduto {
+	width: 20vw;
+	height: 22vh;
+	flex-direction: column;
+	justify-content: center;
+	z-index: 12;
+}
+
+#cancelarProduto h4 {
+	margin-bottom: 2rem;
+}
+
+#cancelarProduto button {
+	margin-bottom: 1.5rem;
+}
+
+#aderirProduto {
+	width: 20vw;
+	height: 22vh;
+	flex-direction: column;
+	justify-content: center;
+	z-index: 12;
+}
+
+#aderirProduto h4 {
+	margin-bottom: 2rem;
+}
+
+#aderirProduto button {
+	margin-bottom: 1.5rem;
+}
+
+
+#atualizarLimite{
+	width: 20vw;
+	height: 30vh;
+	flex-direction: column;
+	justify-content: center;
+}
+
+ #atualizarLimite h4 {
+	margin-bottom: 2rem;
+}
+
+#atualizarLimite button {
+	margin-bottom: 1.5rem;
+}
